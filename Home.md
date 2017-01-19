@@ -12,4 +12,4 @@ Tämä on harjoitustyön etusivu
 
 * Nimimerkki
 * Versionumero X.Y.Z
-* [Linkki vaatimusmäärittelyyn](TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-vaatimusmaarittely.md)
+* [Linkki vaatimusmäärittelyyn](TTOS0100-Ohjelmistosuunnittelu-ja-testaus/vaatimusmaarittely-runko/vaatimusmaarittely.md)
